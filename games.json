@@ -1,0 +1,37 @@
+{
+ bypassVersion": 1,
+  "libs": "https://github.com/bgmiplay6803/SAFE/releases/download/Server/unrealhax.zip",
+  "gamesList": [
+    {
+      "title": "PUBG GLOBAL",
+      "package": "com.tencent.ig",
+      "version": "4.0.1",
+      "status": "Safe"
+    },
+    {
+      "title": "PUBG KOREA",
+      "package": "com.pubg.krmobile",
+      "version": "3.9.0",
+      "status": "Safe"
+    },
+      {
+        "title": "PUBG VIETNAM",
+        "package": "com.vng.pubgmobile",
+        "version": "3.9.0",
+        "status": "Safe"
+      },
+    {
+      "title": "PUBG INDIA",
+      "package": "com.pubg.imobile",
+      "version": "4.0.1",
+      "status": "Safe"
+    },
+      {
+        "title": "PUBG INDIA",
+        "package": "com.pubg.imobile",
+        "version": "4.0.1",
+        "status": "Safe"
+      }
+  
+  ]
+}
